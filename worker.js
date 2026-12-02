@@ -49,7 +49,7 @@ export default {
   let quota=null;
   if(path==='/explain'){
    try{
-    const quotaResponse=await fetch(env.SUPABASE_URL.replace(/\\/$/,'')+'/rest/v1/rpc/consume_ai_daily_quota',{
+    const quotaResponse=await fetch(env.SUPABASE_URL.replace(/\/$/,'')+'/rest/v1/rpc/consume_ai_daily_quota',{
      method:'POST',
      headers:{apikey:env.SUPABASE_PUBLISHABLE_KEY,Authorization:auth,'Content-Type':'application/json'},
      body:'{}'
